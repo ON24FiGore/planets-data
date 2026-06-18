@@ -1,0 +1,84 @@
+{
+  "planets": [
+    {
+      "name": "Mercury",
+      "subtitle": "1st from the Sun",
+      "emoji": "☿️",
+      "funFact": "A year on Mercury is just 88 Earth days!",
+      "gravity": 3.7,
+      "meanRadius": 2439.7,
+      "distanceFromSun": "57.9 million km",
+      "numberOfMoons": 0
+    },
+    {
+      "name": "Venus",
+      "subtitle": "2nd from the Sun",
+      "emoji": "♀️",
+      "funFact": "It spins backwards compared to most planets.",
+      "gravity": 8.87,
+      "meanRadius": 6051.8,
+      "distanceFromSun": "108.2 million km",
+      "numberOfMoons": 0
+    },
+    {
+      "name": "Earth",
+      "subtitle": "3rd from the Sun",
+      "emoji": "🌍",
+      "funFact": "The only known planet with life on it!",
+      "gravity": 9.81,
+      "meanRadius": 6371.0,
+      "distanceFromSun": "149.6 million km",
+      "numberOfMoons": 1
+    },
+    {
+      "name": "Mars",
+      "subtitle": "4th from the Sun",
+      "emoji": "🔴",
+      "funFact": "Has the tallest volcano in the solar system.",
+      "gravity": 3.72,
+      "meanRadius": 3389.5,
+      "distanceFromSun": "227.9 million km",
+      "numberOfMoons": 2
+    },
+    {
+      "name": "Jupiter",
+      "subtitle": "5th from the Sun",
+      "emoji": "🟠",
+      "funFact": "So big that 1,300 Earths could fit inside!",
+      "gravity": 24.79,
+      "meanRadius": 69911.0,
+      "distanceFromSun": "778.5 million km",
+      "numberOfMoons": 95
+    },
+    {
+      "name": "Saturn",
+      "subtitle": "6th from the Sun",
+      "emoji": "🪐",
+      "funFact": "Its rings are made of ice and rock.",
+      "gravity": 10.44,
+      "meanRadius": 58232.0,
+      "distanceFromSun": "1.43 billion km",
+      "numberOfMoons": 146
+    },
+    {
+      "name": "Uranus",
+      "subtitle": "7th from the Sun",
+      "emoji": "🔵",
+      "funFact": "It rotates on its side like a rolling ball.",
+      "gravity": 8.69,
+      "meanRadius": 25362.0,
+      "distanceFromSun": "2.87 billion km",
+      "numberOfMoons": 28
+    },
+    {
+      "name": "Neptune",
+      "subtitle": "8th from the Sun",
+      "emoji": "💙",
+      "funFact": "Has winds faster than any other planet.",
+      "gravity": 11.15,
+      "meanRadius": 24622.0,
+      "distanceFromSun": "4.5 billion km",
+      "numberOfMoons": 16
+    }
+  ]
+}
